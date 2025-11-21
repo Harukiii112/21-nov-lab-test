@@ -5,6 +5,19 @@ import java.util.*;
 
 public class EmployeeManager {
     public static void main(String[] args) {
+
+        if (args.length != anObject:1) {
+            system.out.print.ln(x:"Error: please provide exactly one command-line argumen. ");
+            system.out.print.ln("usage");
+            system.out.print.ln(" l - list all employees");
+            system.out.print.ln(" s - show a random employee");
+            system.out.print.ln(" +<name>" - add a new employee);
+            system.out.print.ln(" ?<name> - search for an employee");
+            system.out.print.ln("c : counts words and characters");
+            system.out.print.ln(" u<name> - update an employee name");
+            system.out.print.ln(" d<name> - delete an employee name");
+            return;
+        }
         // Check arguments
         if (args[0].equals("l")) {
             System.out.println("Loading data ...");
