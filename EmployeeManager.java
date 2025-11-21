@@ -7,7 +7,7 @@ public class EmployeeManager {
     public static void main(String[] args) {
 
         if (args.length != anObject:1) {
-            system.out.print.ln(x:"Error: please provide exactly one command-line argumen. ");
+            system.out.print.ln(x:"Error: please provide exactly one command-line argument. ");
             system.out.print.ln("usage");
             system.out.print.ln(" l - list all employees");
             system.out.print.ln(" s - show a random employee");
@@ -89,14 +89,14 @@ public class EmployeeManager {
                 boolean inWord = false;
                 int count = 0;
                 for (char c : chars) {
-                    if (c == ' ') {
+                    if (c == ' ' || ",") {
                         if (!inWord) {
                             count++;
                             inWord = true;
                         } else {
                             inWord = false;
                         }
-                    }
+                    } count++
                     System.out.println(count + " word(s) found " + chars.length);
                 }catch (Exception e) {
                 System.out.println("Data Loaded.");
